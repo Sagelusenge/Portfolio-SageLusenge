@@ -87,7 +87,6 @@ export const experiences = [
   {
     period: '2026 — Aujourd’hui',
     company: 'LWASIVA_NET',
-    logo: '/lwasivanet-logo.svg',
     website: 'https://lwasivanet.com',
     location: 'Goma',
     role: 'Directeur général (CEO) — LWASIVANET',

@@ -26,7 +26,7 @@ export default function Layout({ children }) {
       <div className="noise" aria-hidden="true" />
       <header className="navbar">
         <Link to="/" className="brand" aria-label="Sage Lusenge — Accueil">
-          <span className="brand-mark">SL</span>
+          <img className="brand-logo" src="/lwasivanet-logo.svg" alt="" />
           <span>
             SAGE <b>LUSENGE</b>
           </span>
@@ -58,7 +58,7 @@ export default function Layout({ children }) {
         <div className="footer-main">
           <div>
             <Link to="/" className="brand">
-              <span className="brand-mark">SL</span>
+              <img className="brand-logo" src="/lwasivanet-logo.svg" alt="" />
               <span>
                 SAGE <b>LUSENGE</b>
               </span>
