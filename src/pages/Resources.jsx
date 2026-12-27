@@ -113,6 +113,14 @@ export default function Resources() {
                   <div className="resource-preview">
                     {resource.mime_type.startsWith("image/") ? (
                       <img src={fileUrl} alt="" loading="lazy" />
+                    ) : resource.mime_type === "application/pdf" ? (
+                      <iframe
+                        className="resource-pdf-preview"
+                        src={`${fileUrl}#page=1&toolbar=0&navpanes=0&scrollbar=0`}
+                        title={`Première page : ${resource.title}`}
+                        loading="lazy"
+                        tabIndex={-1}
+                      />
                     ) : (
                       <Icon />
                     )}
