@@ -302,6 +302,7 @@ app.get("/api/resources/:id/file", async (req, res) => {
       : "attachment";
   res.setHeader("Content-Type", resource.mime_type);
   res.setHeader("Cross-Origin-Resource-Policy", "cross-origin");
+  res.removeHeader("X-Frame-Options");
   res.setHeader(
     "Content-Disposition",
     `${disposition}; filename*=UTF-8''${encodeURIComponent(resource.file_name)}`,
